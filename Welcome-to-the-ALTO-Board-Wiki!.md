@@ -17,7 +17,7 @@ View all open issues <a href=https://github.com/altoxml/schema/issues><b>here</b
 View all closed issues <a href=https://github.com/altoxml/schema/issues?q=is%3Aissue+is%3Aclosed><b>here</b></a>.
 
 ### ALTO Board membership criteria
-View the ALTO Board membership criteria <a href=https://github.com/altoxml/board/wiki/ALTO%20Board%20Membership%20Criteria.html><b>here</b></a>.
+View the ALTO Board membership criteria <a href=http://altoxml.github.io/ALTO%20Board%20Membership%20Criteria.html><b>here</b></a>.
 
 ### Other stuff
 * [ALTO XML at the Library of Congress](http://www.loc.gov/standards/alto/)
