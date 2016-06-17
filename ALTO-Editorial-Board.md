@@ -1,4 +1,4 @@
-ALTO board meeting minutes, agendas, and miscellaneous business.
+## ALTO board meeting agendas and minutes
 
 * [2016-06-16 ALTO Board Meeting Agenda](http://altoxml.github.io/2016-06-16%20ALTO%20Board%20Meeting%20Agenda.html)
 * [2016-05-18 ALTO Board Meeting Minutes](http://altoxml.github.io/2016-05-18%20ALTO%20Board%20Meeting%20Minutes.html)
